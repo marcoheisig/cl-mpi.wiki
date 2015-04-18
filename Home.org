@@ -19,10 +19,10 @@ If you have any questions or suggestions, feel free to contact me.
 
 ** Testing
   To run the testsuite:
-  mpirun -np 2 sbcl --noinform --quit --eval "(asdf:test-system :cl-mpi)" --eval "(mpi:mpi-finalize)"
+  =mpirun -np 2 sbcl --noinform --quit --eval "(asdf:test-system :cl-mpi)" --eval "(mpi:mpi-finalize)"=
 
   To run the benchmarks
-  mpirun -np 2 sbcl --noinform --quit --eval "(asdf:test-system :cl-mpi-benchmarks)" --eval "(mpi:mpi-finalize)"
+  =mpirun -np 2 sbcl --noinform --quit --eval "(asdf:test-system :cl-mpi-benchmarks)" --eval "(mpi:mpi-finalize)"=
 
 ** Authors
   Alex Fukunaga
